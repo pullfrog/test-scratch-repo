@@ -13,3 +13,5 @@ The code is deliberately minimal so agent runs stay fast and predictable:
 - `.github/workflows/ci.yml` — runs the tests and a stub lint step on pushes and pull requests to `main`.
 
 Nothing here is production code; issues, branches, and pull requests are expected to be throwaway.
+
+The Linear integration checks rely on this repo, so keep it in place even though its contents are disposable.
